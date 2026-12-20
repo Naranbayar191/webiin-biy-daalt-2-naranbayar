@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нэвтрэх - GTC Mongolia</title>
+    <link rel="icon" href="./icon 1.jpg">
+    <link rel="stylesheet" href="./бие даалт 2.css.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="./index.html" class="logo">GTC <span>MONGOLIA</span></a>
+            <nav class="nav-links">
+                <a href="./index.html">Нүүр</a>
+                <a href="./index.html#tours">Аяллууд</a>
+                <a href="./bidnii tuhai.html">Бидний тухай</a>
+                <a href="./holboo barih.html">Холбоо барих</a>
+            </nav>
+            <a href="./shineer burtguuleh.html" class="btn-call">Бүртгүүлэх</a>
+        </div>
+    </header>
+
+    <section class="container auth-section">
+        <div class="auth-box">
+            <span class="country">Хэрэглэгчийн хэсэг</span>
+            <h2>Системд нэвтрэх</h2>
+
+            <form id="login-form" class="booking-form">
+                <label>Утасны дугаар (зөвхөн 8 тоо)</label>
+                <input id="login-phone" type="tel" maxlength="8" placeholder="99110000" oninput="this.value = this.value.replace(/[^0-9]/g, '')" required>
+
+                <label>Нууц үг</label>
+                <input id="login-pass" type="password" placeholder="••••••••" required>
+
+                <button type="submit" class="btn-primary full-btn">Нэвтрэх</button>
+            </form>
+
+            <div id="login-msg" class="success-msg"></div>
+
+            <p class="date" style="margin-top: 18px; text-align: center;">
+                Бүртгэлгүй юу? <a href="./shineer burtguuleh.html" class="back-link">Шинээр бүртгүүлэх</a>
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>© 2026 GTC Mongolia (Global Travel Corporation). Утас: 7606-0606</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("login-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const phone = document.getElementById("login-phone").value.trim();
+            const pass = document.getElementById("login-pass").value;
+            const savedPhone = localStorage.getItem("gtcPhone") || "99110000";
+            const savedPass = localStorage.getItem("gtcPass") || "123456";
+            const msg = document.getElementById("login-msg");
+
+            msg.style.display = "block";
+            if (phone.length !== 8 || phone !== savedPhone || pass !== savedPass) {
+                msg.style.backgroundColor = "#450a0a";
+                msg.style.borderColor = "red";
+                msg.style.color = "#fecaca";
+                msg.innerText = "Утасны дугаар эсвэл нууц үг буруу байна.";
+                return;
+            }
+
+            msg.style.backgroundColor = "#064e3b";
+            msg.style.borderColor = "#10b981";
+            msg.style.color = "#6ee7b7";
+            msg.innerHTML = '✅ Амжилттай нэвтэрлээ! <a href="./index.html" class="back-link">Нүүр хуудас руу орох →</a>';
+        });
+    </script>
+
+</body>
+</html>

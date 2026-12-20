@@ -1,0 +1,283 @@
+/* GTC Mongolia - НҮҮР ХУУДАС (index.html) -ийн бүрэн загвар
+   Анхаар: энэ файл өөрөө бүрэн ажиллана. Бусад хуудасны CSS-тэй хамааралгүй. */
+
+:root {
+    --bg: #061418;
+    --bg-2: #0a1c21;
+    --card: #0b1e24;
+    --line: #17343c;
+    --teal: #2fd3b4;
+    --teal-btn: #0b7a6d;
+    --teal-btn-hover: #0e9484;
+    --text: #e8f1f2;
+    --muted: #8fa5aa;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+a { text-decoration: none; color: inherit; }
+img, video { max-width: 100%; display: block; }
+.container { width: 100%; max-width: 1540px; margin: 0 auto; padding: 0 24px; }
+
+/* ========== 1. ДЭЭД МЭДЭЭЛЛИЙН МӨР (утас + холбоос + ОГНОО) ========== */
+.topbar { background: #04100f; font-size: 14px; border-bottom: 1px solid var(--line); }
+.topbar-content { display: flex; justify-content: space-between; align-items: center; height: 42px; gap: 20px; }
+.topbar-phone { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.topbar-right { display: flex; align-items: center; gap: 26px; }
+.topbar-links { display: flex; gap: 26px; font-weight: 600; }
+.topbar-links a:hover { color: var(--teal); }
+.date-badge { background: rgba(47,211,180,.12); color: var(--teal); border: 1px solid rgba(47,211,180,.35); padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+
+/* ========== 2. ҮНДСЭН ЦЭС ========== */
+.navbar { position: sticky; top: 0; z-index: 100; background: rgba(10,28,33,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.nav-content { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 24px; }
+.logo { display: flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 800; line-height: 1; letter-spacing: .5px; }
+.logo img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; }
+.logo span { color: #fff; }
+.logo small { display: block; font-size: 22px; font-weight: 800; }
+.nav-links { display: flex; gap: 6px; margin-right: auto; margin-left: 40px; }
+.nav-links a { position: relative; padding: 26px 18px; font-weight: 600; color: #cfe0e2; transition: color .2s; }
+.nav-links a:hover { color: var(--teal); }
+.nav-links a.active { color: var(--teal); }
+.nav-links a.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--teal); border-radius: 3px 3px 0 0; }
+.nav-right { display: flex; align-items: center; gap: 22px; }
+.nav-login { font-weight: 600; }
+.nav-login:hover { color: var(--teal); }
+.btn-pill { display: inline-block; background: var(--teal-btn); color: #fff; padding: 11px 22px; border-radius: 30px; font-weight: 700; font-size: 15px; transition: background .2s; }
+.btn-pill:hover { background: var(--teal-btn-hover); }
+
+/* ========== 3. HERO ========== */
+.hero { position: relative; min-height: 400px; background: url("./ehleliin tom zurag.jpg") center/cover no-repeat; border-bottom: 1px solid var(--line); }
+.hero-overlay { min-height: 400px; padding: 44px 0; display: flex; align-items: center; background: linear-gradient(90deg, rgba(6,28,38,.93) 0%, rgba(6,28,38,.72) 38%, rgba(6,28,38,.1) 75%, rgba(6,28,38,0) 100%); }
+.hero-text { max-width: 760px; margin-left: 0; }
+.hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 14px; }
+.hero-eyebrow i { font-style: normal; color: var(--teal); }
+.hero-text h1 { font-size: 42px; line-height: 1.12; margin-bottom: 14px; will-change: transform; }
+.hero-text h1 em { font-style: normal; color: var(--teal); }
+.hero-text p { color: #dbe8ea; font-size: 16px; max-width: 600px; margin-bottom: 18px; }
+.hero-text p a { text-decoration: underline; }
+.btn-main { display: inline-flex; align-items: center; gap: 10px; background: var(--teal-btn); color: #fff; padding: 14px 18px; border-radius: 8px; font-weight: 700; margin-bottom: 18px; transition: background .2s; }
+.btn-main:hover { background: var(--teal-btn-hover); }
+.hero-pills { display: flex; gap: 14px; flex-wrap: wrap; }
+.pill { display: inline-flex; align-items: center; gap: 8px; background: var(--teal-btn); color: #fff; padding: 14px 24px; border-radius: 40px; font-weight: 700; transition: background .2s, transform .2s; }
+.pill:hover { background: var(--teal-btn-hover); transform: translateY(-2px); }
+.pill.outline { background: rgba(4,16,15,.55); border: 2px solid #fff; }
+
+/* ========== 4. АЯЛЛЫН КАРТУУД ========== */
+.tours-section { padding-top: 34px; padding-bottom: 20px; }
+.section-title { margin-bottom: 22px; }
+.section-title h2 { font-size: 26px; }
+.section-title p { color: var(--muted); font-size: 14px; }
+.tour-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.tour-card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; transition: transform .25s, border-color .25s, box-shadow .25s; }
+.tour-card:hover { transform: translateY(-5px); border-color: var(--teal-btn); box-shadow: 0 14px 30px rgba(0,0,0,.45); }
+.card-img { position: relative; height: 205px; overflow: hidden; }
+.card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s; }
+.tour-card:hover .card-img img { transform: scale(1.07); }
+.chip { position: absolute; top: 12px; left: 12px; background: rgba(6,20,24,.78); color: #fff; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 6px; backdrop-filter: blur(3px); }
+.chip.hot { left: auto; right: 12px; background: #d6453d; }
+.chip.new { left: auto; right: 12px; background: var(--teal-btn); }
+.card-body { padding: 16px 16px 14px; flex: 1; }
+.card-body h3 { font-size: 16px; text-transform: uppercase; line-height: 1.3; min-height: 42px; margin-bottom: 8px; }
+.meta { display: flex; gap: 14px; color: var(--muted); font-size: 13px; margin-bottom: 10px; }
+.price { font-size: 22px; font-weight: 800; color: #fff; }
+.price small { font-size: 13px; font-weight: 500; color: var(--muted); }
+.card-footer { border-top: 1px solid var(--line); padding: 12px 16px; display: flex; justify-content: flex-end; }
+.btn-detail { background: var(--teal-btn); color: #fff; padding: 9px 16px; border-radius: 6px; font-weight: 700; font-size: 14px; transition: background .2s; }
+.btn-detail:hover { background: var(--teal-btn-hover); }
+
+/* ========== 5. GIF БАННЕР ========== */
+.banner-section { padding-top: 26px; }
+.gif-banner { display: block; width: 100%; height: 300px; object-fit: contain; background: #fff; border-radius: 10px; border: 1px solid var(--line); }
+@media (max-width: 760px) { .gif-banner { height: 180px; } }
+.banner-row { display: flex; justify-content: space-around; align-items: center; gap: 16px; height: 300px; padding: 10px; background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.banner-row .gif-banner { width: auto; max-width: 32%; height: 100%; background: transparent; border: none; border-radius: 0; }
+
+/* ========== 6. ВИДЕО БА ДУУ ========== */
+.media-section { padding-top: 40px; padding-bottom: 60px; }
+.media-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.media-box { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.media-box h3 { color: var(--teal); font-size: 18px; }
+.media-box p { color: var(--muted); font-size: 14px; }
+.media-box video { width: 100%; height: 300px; object-fit: cover; border-radius: 8px; background: #000; }
+.media-box audio { width: 100%; margin-top: auto; }
+
+/* ========== 7. ХӨЛ ХЭСЭГ ========== */
+.footer { background: #04100f; border-top: 1px solid var(--line); color: #c3d4d7; padding-top: 44px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 30px; padding-bottom: 34px; }
+.footer h4 { color: #fff; margin-bottom: 14px; font-size: 17px; }
+.footer p { margin-bottom: 7px; font-size: 14px; }
+.footer-links a { display: block; margin-bottom: 8px; font-size: 14px; }
+.footer-links a:hover { color: var(--teal); }
+.footer-slogan { color: var(--teal); font-weight: 700; margin-top: 10px; }
+.footer-bottom { border-top: 1px solid var(--line); text-align: center; padding: 16px; font-size: 13px; color: var(--muted); }
+
+/* ========== 8. ЦАСАН ХӨДӨЛГӨӨН (JS-ээр үүснэ) ========== */
+.snowflake { position: fixed; top: -20px; color: #fff; opacity: .8; pointer-events: none; z-index: 999; user-select: none; animation: fall linear infinite; }
+@keyframes fall {
+    to { transform: translateY(105vh) translateX(40px) rotate(360deg); }
+}
+
+/* ========== 9. ХЭМЖЭЭ ТААРУУЛАХ ========== */
+@media (max-width: 1300px) { .tour-grid { grid-template-columns: repeat(3, 1fr); } .topbar-links { gap: 16px; } }
+@media (max-width: 1000px) {
+    .tour-grid { grid-template-columns: repeat(2, 1fr); }
+    .media-grid, .footer-grid { grid-template-columns: 1fr; }
+    .nav-links { margin-left: 10px; }
+    .nav-links a { padding: 26px 10px; }
+}
+@media (max-width: 760px) {
+    .topbar-links { display: none; }
+    .topbar-content { justify-content: space-between; }
+    .nav-content { flex-wrap: wrap; height: auto; padding: 10px 24px; }
+    .nav-links { order: 3; width: 100%; margin: 0; overflow-x: auto; }
+    .nav-links a { padding: 12px 10px; white-space: nowrap; }
+    .hero, .hero-overlay { min-height: 380px; }
+    .hero-text h1 { font-size: 30px; }
+}
+@media (max-width: 520px) { .tour-grid { grid-template-columns: 1fr; } }
+
+
+/* =====================================================================
+   БУСАД ХУУДАСНЫ ЗАГВАР (дэлгэрэнгүй, захиалга, нэвтрэх, бидний тухай,
+   холбоо барих). Нүүр хуудсын teal өнгөтэй ижил болгосон тул бүх хуудсанд
+   ЗӨВХӨН энэ ганц CSS файлыг холбоход хангалттай.
+   ===================================================================== */
+
+/* ---------- 10. Хуучин хуудсуудын товч, цэсний нийцтэй байдал ---------- */
+.btn-call, .btn-primary, .btn-outline { display: inline-block; border-radius: 8px; font-weight: 700; transition: background .2s, color .2s, transform .2s; }
+.btn-call { background: var(--teal-btn); color: #fff; padding: 10px 20px; font-size: 14px; border-radius: 30px; }
+.btn-call:hover { background: var(--teal-btn-hover); }
+.btn-primary { background: var(--teal-btn); color: #fff; padding: 14px 28px; border: none; font-size: 15px; cursor: pointer; }
+.btn-primary:hover { background: var(--teal-btn-hover); transform: translateY(-2px); }
+.btn-outline { border: 1.5px solid var(--teal); color: var(--teal); padding: 8px 16px; font-size: 13px; }
+.btn-outline:hover { background: var(--teal); color: #04100f; }
+.nav-right .date-badge { margin: 0; }
+.date { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+.badge { position: absolute; top: 12px; left: 12px; background: rgba(6,20,24,.78); color: #fff; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 6px; }
+.badge.hot { background: #d6453d; left: auto; right: 12px; }
+.country { color: var(--teal); font-size: 12px; font-weight: 700; text-transform: uppercase; }
+.price strong, .booking-price { color: var(--teal); font-weight: 800; }
+.price strong { font-size: 20px; }
+.footer h3 { color: #fff; margin-bottom: 14px; font-size: 17px; }
+
+/* ---------- 11. ДЭЛГЭРЭНГҮЙ ХУУДАС ---------- */
+.detail-section { padding: 40px 24px 80px; }
+.back-link { display: inline-block; color: var(--teal); font-weight: 700; font-size: 14px; margin-bottom: 20px; }
+.back-link:hover { text-decoration: underline; }
+.detail-header h1 { font-size: 32px; margin: 6px 0 24px; }
+.detail-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 35px; align-items: start; }
+.detail-content h2 { margin-bottom: 20px; }
+.day-box, .included-box, .booking-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.day-box { padding: 20px; margin-bottom: 16px; transition: border-color .2s; }
+.day-box:hover { border-color: var(--teal-btn); }
+.day-box h4 { color: var(--teal); margin-bottom: 6px; }
+.day-box p { color: #c3d4d7; font-size: 14px; }
+.included-box { padding: 20px; margin-top: 24px; }
+.included-box h3 { color: var(--teal); margin-bottom: 10px; }
+.included-box li, .included-box p { color: #c3d4d7; font-size: 14px; }
+
+/* ---------- 12. ЗАХИАЛГЫН КАРТ БА ФОРМ ---------- */
+.booking-card { padding: 26px; position: sticky; top: 100px; }
+.booking-price { font-size: 28px; margin: 4px 0 10px; }
+.booking-form label { display: block; font-size: 13px; font-weight: 700; margin: 12px 0 5px; color: #c3d4d7; }
+.booking-form input, .booking-form select, .booking-form textarea {
+    width: 100%; padding: 10px 12px; background: #0f2a31; color: #fff;
+    border: 1px solid var(--line); border-radius: 8px; font-family: inherit; font-size: 14px;
+}
+.booking-form input:focus, .booking-form select:focus, .booking-form textarea:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 2px rgba(47,211,180,.2); }
+.booking-form textarea { resize: vertical; min-height: 90px; }
+.full-btn { width: 100%; margin-top: 18px; text-align: center; }
+.success-msg { display: none; background: #06382b; border: 1px solid #10b981; color: #6ee7b7; padding: 14px; border-radius: 8px; margin-top: 15px; font-size: 13px; font-weight: 700; }
+.success-msg:target, .success-msg.show { display: block; }
+
+/* ---------- 13. НЭВТРЭХ / БҮРТГҮҮЛЭХ ХУУДАС ---------- */
+.auth-section { padding: 80px 24px; display: flex; justify-content: center; }
+.auth-box { background: var(--card); border: 1px solid var(--line); padding: 35px; border-radius: 12px; width: 100%; max-width: 420px; }
+.auth-box h2 { text-align: center; margin-bottom: 20px; color: var(--teal); }
+.fb-btn { display: inline-block; background: #1877f2; color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 13px; font-weight: 700; margin-top: 15px; transition: filter .2s; }
+.fb-btn:hover { filter: brightness(1.15); }
+
+/* ---------- 14. БИДНИЙ ТУХАЙ: ЗУРГИЙН ЦОМОГ ---------- */
+.about-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 15px; }
+.gallery-item { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; text-align: center; transition: transform .25s, border-color .25s; }
+.gallery-item:hover { transform: translateY(-4px); border-color: var(--teal-btn); }
+.gallery-item img { width: 100%; height: 140px; object-fit: cover; display: block; }
+.gallery-item span { display: block; padding: 8px; font-size: 12px; color: #c3d4d7; font-weight: 700; }
+
+/* ---------- 15. ХОЛБОО БАРИХ: ГАЗРЫН ЗУРАГ ---------- */
+.contact-map { width: 100%; height: 200px; border: 0; border-radius: 8px; margin-top: 8px; }
+
+/* ---------- 16. БУСАД ХУУДАСНЫ ХЭМЖЭЭ ТААРУУЛАХ ---------- */
+@media (max-width: 900px) {
+    .detail-grid { grid-template-columns: 1fr; }
+    .booking-card { position: static; }
+}
+@media (max-width: 640px) {
+    .about-gallery { grid-template-columns: repeat(2, 1fr); }
+    .detail-header h1 { font-size: 24px; }
+}
+
+
+/* =====================================================================
+   17. ДЭЛГЭРЭНГҮЙ ХУУДАСНЫ ЗУРАГ: хайчлахгүй, бүтнээр нь харуулна
+   (өмнө нь object-fit: cover + тогтмол өндөр тул зураг томорч таслагдаж байсан)
+   ===================================================================== */
+.detail-banner { width: 100%; height: auto; max-height: 560px; object-fit: contain; background: #0f2a31; border-radius: 12px; margin-bottom: 35px; border: 1px solid var(--line); }
+
+/* =====================================================================
+   18. БИДНИЙ ТУХАЙ / ХОЛБОО БАРИХ ХУУДСУУДЫН НЭМЭЛТ ЗАГВАР
+   ===================================================================== */
+.page-hero { background: linear-gradient(90deg, rgba(6,28,38,.96) 0%, rgba(6,28,38,.72) 100%), url("./ehleliin tom zurag.jpg") center/cover no-repeat; padding: 64px 0 58px; border-bottom: 1px solid var(--line); }
+.breadcrumb { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+.breadcrumb a { color: var(--teal); }
+.page-hero h1 { font-size: 38px; line-height: 1.15; margin-bottom: 10px; }
+.page-hero h1 em { font-style: normal; color: var(--teal); }
+.page-hero p { color: #cfe0e2; max-width: 640px; }
+
+.page-section { padding: 52px 24px; }
+.page-section.alt { background: #08191e; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); max-width: none; }
+.page-section h2 { font-size: 26px; margin-bottom: 8px; }
+.page-section h2::after { content: ""; display: block; width: 54px; height: 3px; background: var(--teal); margin-top: 10px; border-radius: 2px; }
+.lead { color: #c3d4d7; margin: 16px 0; }
+
+.about-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 38px; align-items: center; }
+.about-photo { width: 100%; height: 340px; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); }
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 30px; }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px 14px; text-align: center; }
+.stat strong { display: block; font-size: 28px; color: var(--teal); }
+.stat span { color: var(--muted); font-size: 13px; }
+
+.values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px; }
+.value-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; transition: transform .25s, border-color .25s; }
+.value-card:hover { transform: translateY(-4px); border-color: var(--teal-btn); }
+.value-card .ico { font-size: 30px; margin-bottom: 10px; display: block; }
+.value-card h3 { color: var(--teal); margin-bottom: 6px; font-size: 18px; }
+.value-card p { color: #c3d4d7; font-size: 14px; }
+
+.cta-band { background: linear-gradient(90deg, #0b7a6d, #0e9484); border-radius: 14px; padding: 32px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+.cta-band h3 { font-size: 22px; }
+.cta-band p { color: #e3f6f2; }
+.cta-band .btn-light { background: #fff; color: #08342e; padding: 12px 26px; border-radius: 30px; font-weight: 800; }
+.cta-band .btn-light:hover { background: #e3f6f2; }
+
+.contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 30px; align-items: start; }
+.contact-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 26px; }
+.contact-card h3 { color: var(--teal); margin-bottom: 14px; }
+.contact-item { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.contact-item:last-of-type { border-bottom: none; }
+.contact-item .ico { font-size: 22px; width: 34px; text-align: center; }
+.contact-item strong { display: block; font-size: 14px; }
+.contact-item span, .contact-item a { color: #c3d4d7; font-size: 14px; }
+.contact-item a:hover { color: var(--teal); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+@media (max-width: 900px) {
+    .about-grid, .contact-grid { grid-template-columns: 1fr; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .values-grid { grid-template-columns: 1fr; }
+    .page-hero h1 { font-size: 28px; }
+}
+@media (max-width: 520px) { .form-row { grid-template-columns: 1fr; } }

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бүртгүүлэх - GTC Mongolia</title>
+    <link rel="icon" href="./icon 1.jpg">
+    <link rel="stylesheet" href="./бие даалт 2.css.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="./index.html" class="logo">GTC <span>MONGOLIA</span></a>
+            <nav class="nav-links">
+                <a href="./index.html">Нүүр</a>
+                <a href="./index.html#tours">Аяллууд</a>
+                <a href="./bidnii tuhai.html">Бидний тухай</a>
+                <a href="./holboo barih.html">Холбоо барих</a>
+            </nav>
+            <a href="./nevtreh.html" class="btn-call">Нэвтрэх</a>
+        </div>
+    </header>
+
+    <section class="container auth-section">
+        <div class="auth-box">
+            <span class="country">Шинэ хэрэглэгч</span>
+            <h2>Бүртгэл үүсгэх</h2>
+
+            <form id="register-form" class="booking-form" novalidate>
+                <label>Овог, нэр (зөвхөн үсэг)</label>
+                <input id="reg-name" type="text" placeholder="Бат Болд">
+
+                <label>Имэйл хаяг</label>
+                <input id="reg-email" type="email" placeholder="example@mail.com">
+
+                <label>Утасны дугаар (8 оронтой тоо)</label>
+                <input id="reg-phone" type="tel" maxlength="8" placeholder="99110000">
+
+                <label>Нууц үг зохиох (хамгийн багадаа 6 тэмдэгт)</label>
+                <input id="reg-pass" type="password" placeholder="••••••••">
+
+                <button type="submit" class="btn-primary full-btn">Бүртгүүлэх</button>
+            </form>
+
+            <div id="reg-msg" class="success-msg"></div>
+
+            <p class="date" style="margin-top: 18px; text-align: center;">
+                Бүртгэлтэй юу? <a href="./nevtreh.html" class="back-link">Нэвтрэх</a>
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>© 2026 GTC Mongolia (Global Travel Corporation). Утас: 7606-0606</p>
+        </div>
+    </footer>
+
+    <script>
+        const nameInput = document.getElementById("reg-name");
+        const emailInput = document.getElementById("reg-email");
+        const phoneInput = document.getElementById("reg-phone");
+        const passInput = document.getElementById("reg-pass");
+        const msg = document.getElementById("reg-msg");
+
+        // Нэр дээр зөвхөн үсэг, зай, зураас үлдээнэ
+        nameInput.addEventListener("input", function () {
+            this.value = this.value.replace(/[0-9!@#$%^&*()_+=[\]{};':"\\|,.<>/?~`]/g, "");
+        });
+
+        // Утасны дугаар дээр зөвхөн тоо үлдээнэ
+        phoneInput.addEventListener("input", function () {
+            this.value = this.value.replace(/\D/g, "").slice(0, 8);
+        });
+
+        function showMsg(text, isError) {
+            msg.style.display = "block";
+            if (isError) {
+                msg.style.backgroundColor = "#450a0a";
+                msg.style.borderColor = "red";
+                msg.style.color = "#fecaca";
+                msg.innerText = text;
+            } else {
+                msg.style.backgroundColor = "#064e3b";
+                msg.style.borderColor = "#10b981";
+                msg.style.color = "#6ee7b7";
+                msg.innerHTML = text;
+            }
+        }
+
+        document.getElementById("register-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const name = nameInput.value.trim();
+            const email = emailInput.value.trim();
+            const phone = phoneInput.value.trim();
+            const pass = passInput.value;
+
+            if (name.length < 2) {
+                showMsg("Нэрээ зөв оруулна уу (зөвхөн үсэг).", true);
+                return;
+            }
+            if (!email.includes("@")) {
+                showMsg("Имэйл хаягаа зөв оруулна уу.", true);
+                return;
+            }
+            if (phone.length !== 8) {
+                showMsg("Утасны дугаар яг 8 оронтой тоо байх ёстой.", true);
+                return;
+            }
+            if (pass.length < 6) {
+                showMsg("Нууц үг хамгийн багадаа 6 тэмдэгт байх ёстой.", true);
+                return;
+            }
+
+            try {
+                localStorage.setItem("gtcPhone", phone);
+                localStorage.setItem("gtcPass", pass);
+            } catch (err) {
+                // file:// дээр localStorage хаалттай байсан ч алдаа гаргахгүй
+            }
+
+            showMsg('✅ Бүртгэл амжилттай үүслээ! <a href="./nevtreh.html" class="back-link">Нэвтрэх →</a>', false);
+        });
+    </script>
+
+</body>
+</html>

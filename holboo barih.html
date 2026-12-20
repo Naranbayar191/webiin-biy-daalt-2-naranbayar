@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Холбоо барих | GTC Mongolia</title>
+    <link rel="icon" href="./icon 1.jpg">
+    <link rel="stylesheet" href="./бие даалт 2.css.css">
+</head>
+<body>
+
+    <!-- Дээд мэдээллийн мөр -->
+    <div class="topbar">
+        <div class="container topbar-content">
+            <span class="topbar-phone">📞 +976-76060606</span>
+            <div class="topbar-right">
+                <nav class="topbar-links">
+                    <a href="./index.html">Зээл</a>
+                    <a href="./index.html">Мэдээ</a>
+                    <a href="./index.html">Хамтрагч байгууллагууд</a>
+                    <a href="./bidnii tuhai.html">Бидний тухай</a>
+                    <a href="./holboo barih.html">Холбоо барих</a>
+                </nav>
+                <span id="today-date" class="date-badge"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Үндсэн цэс -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="./index.html" class="logo">
+                <img src="./icon 1.jpg" alt="GTC лого">
+                <span>GTC<small>MONGOLIA</small></span>
+            </a>
+            <nav class="nav-links">
+                <a href="./index.html">Нүүр хуудас</a>
+                <a href="./index.html#tours">Аяллууд</a>
+                <a href="./index.html#media">Бичлэг</a>
+                <a href="./bidnii tuhai.html">Бидний тухай</a>
+                <a href="./holboo barih.html" class="active">Холбоо барих</a>
+            </nav>
+            <div class="nav-right">
+                <a href="./nevtreh.html" class="nav-login">Нэвтрэх</a>
+                <a href="./nevtreh.html" class="btn-pill">Бүртгүүлэх</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Хуудасны гарчиг -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="breadcrumb"><a href="./index.html">Нүүр хуудас</a> / Холбоо барих</div>
+            <h1>Бидэнтэй <em>холбогдох</em></h1>
+            <p>Аяллын талаар асуух зүйл байна уу? Доорх форм бөглөх эсвэл утсаар залгаж лавлана уу.</p>
+        </div>
+    </section>
+
+    <!-- Холбоо барих мэдээлэл + форм -->
+    <section class="container page-section">
+        <div class="contact-grid">
+
+            <!-- Зүүн тал: мэдээлэл ба газрын зураг -->
+            <div class="contact-card">
+                <h3>Холбоо барих мэдээлэл</h3>
+                <div class="contact-item"><span class="ico">📍</span><div><strong>Хаяг</strong><span>УБ хот, Сүхбаатар дүүрэг, City Tower, 7 давхар 701 тоот</span></div></div>
+                <div class="contact-item"><span class="ico">📞</span><div><strong>Утас</strong><a href="tel:+97676060606">7606-0606</a></div></div>
+                <div class="contact-item"><span class="ico">✉️</span><div><strong>Имэйл</strong><a href="mailto:info@global-travel.mn">info@global-travel.mn</a></div></div>
+                <div class="contact-item"><span class="ico">🌐</span><div><strong>Вэбсайт</strong><a href="https://global-travel.mn" target="_blank" rel="noopener">global-travel.mn</a></div></div>
+
+                <iframe class="contact-map" style="height:240px;"
+                    src="https://www.google.com/maps?q=City+Tower+Ulaanbaatar&output=embed"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="GTC Mongolia байршил"></iframe>
+            </div>
+
+            <!-- Баруун тал: лавлах форм -->
+            <div class="booking-card" style="position:static;">
+                <h3 style="color:var(--teal); margin-bottom:6px;">Лавлагаа илгээх</h3>
+                <p style="color:var(--muted); font-size:14px;">Бид тантай аль болох түргэн холбогдоно.</p>
+
+                <form class="booking-form" id="contact-form">
+                    <div class="form-row">
+                        <div>
+                            <label for="name">Таны нэр</label>
+                            <input type="text" id="name" placeholder="Нэр" required>
+                        </div>
+                        <div>
+                            <label for="phone">Утасны дугаар</label>
+                            <input type="tel" id="phone" placeholder="9911-2233" required>
+                        </div>
+                    </div>
+
+                    <label for="email">Имэйл</label>
+                    <input type="email" id="email" placeholder="name@example.com">
+
+                    <label for="tour">Сонирхсон аялал</label>
+                    <select id="tour">
+                        <option>Тайланд</option>
+                        <option>Вьетнам</option>
+                        <option>Хайнань</option>
+                        <option>Япон</option>
+                        <option>Египет</option>
+                        <option>Турк</option>
+                        <option>Хөлөг онгоцны аялал</option>
+                    </select>
+
+                    <label for="msg">Зурвас</label>
+                    <textarea id="msg" placeholder="Асуух зүйлээ бичнэ үү..."></textarea>
+
+                    <button type="submit" class="btn-primary full-btn">Илгээх</button>
+                    <div class="success-msg" id="ok">✅ Баярлалаа! Таны лавлагаа амжилттай илгээгдлээ. Бид тантай удахгүй холбогдоно.</div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Хөл хэсэг -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h4>Холбоо барих</h4>
+                <p>📍 УБ хот, СБД, City Tower, 7 давхар 701 тоот</p>
+                <p>📞 Утас: 7606-0606</p>
+                <p>✉️ Имэйл: info@global-travel.mn</p>
+                <p class="footer-slogan">Дэлхийгээр аялж, дэлхийн дайтай сэтгэе!</p>
+            </div>
+            <div class="footer-links">
+                <h4>Хурдан холбоос</h4>
+                <a href="./index.html">Нүүр хуудас</a>
+                <a href="./index.html#tours">Аяллууд</a>
+                <a href="./bidnii tuhai.html">Бидний тухай</a>
+                <a href="./holboo barih.html">Холбоо барих</a>
+            </div>
+            <div class="footer-links">
+                <h4>Хэрэглэгч</h4>
+                <a href="./nevtreh.html">Нэвтрэх</a>
+                <a href="./nevtreh.html">Бүртгүүлэх</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 GTC Mongolia. Вэбийн үндэс хичээлийн бие даалт №2.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Өнөөдрийн огноо
+        const days = ["Ням", "Даваа", "Мягмар", "Лхагва", "Пүрэв", "Баасан", "Бямба"];
+        const today = new Date();
+        document.getElementById("today-date").innerText =
+            "📅 " + today.getFullYear() + "." + (today.getMonth() + 1) + "." + today.getDate() + " · " + days[today.getDay()];
+
+        // Форм илгээх (зөвхөн хуудсан дээр баталгаажуулах мессеж харуулна)
+        document.getElementById("contact-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            document.getElementById("ok").classList.add("show");
+            this.reset();
+        });
+    </script>
+</body>
+</html>
